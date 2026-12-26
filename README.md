@@ -41,7 +41,7 @@ uv run python benchmarks/sieve_compare.py
 uv run python benchmarks/chakravala_vs_continued_fraction.py
 ```
 
-With pip: `pip install -e . pytest hypothesis`, then `pytest`.
+With pip: `pip install -e . pytest hypothesis matplotlib`, then `pytest`.
 
 ```python
 >>> from ancient_algorithms.kuttaka import two_remainders, mod_inverse_kuttaka

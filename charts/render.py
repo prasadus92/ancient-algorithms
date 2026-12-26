@@ -156,7 +156,7 @@ NARROW = Layout(
     subtitle_chars=52,
     source_chars=54,
     label_chars=14,
-    max_value_ticks=4,
+    max_value_ticks=3,
 )
 """342 units wide, so at 390 px, where the chart gets 351 px, a unit is about 1 px."""
 

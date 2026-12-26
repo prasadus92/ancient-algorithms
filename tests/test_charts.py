@@ -5,6 +5,7 @@ from collections.abc import Callable, Iterator
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+import numpy as np
 import pytest
 from matplotlib.figure import Figure
 from matplotlib.patches import Rectangle
@@ -34,6 +35,14 @@ def plotted(fig: Figure) -> tuple[list[object], list[object]]:
     return lines, bars
 
 
+def scales_markers_and_names(fig: Figure) -> tuple[object, ...]:
+    """The axis scales, the marked points and the names beside the bars."""
+    ax = fig.axes[0]
+    markers = [np.asarray(c.get_offsets()).tolist() for c in ax.collections]
+    names = [" ".join(t.get_text().split()) for t in ax.get_yticklabels()] if ax.patches else []
+    return ax.get_xscale(), ax.get_yscale(), markers, names
+
+
 def words(fig: Figure) -> list[str]:
     """Title, subtitle, source, axis titles and direct labels, with line breaks undone."""
     ax = fig.axes[0]
@@ -48,6 +57,7 @@ def test_both_layouts_show_the_same_data_and_words(build: Callable[[], Chart]) -
     assert any(plotted(wide))
     assert plotted(narrow) == plotted(wide)
     assert words(narrow) == words(wide)
+    assert scales_markers_and_names(narrow) == scales_markers_and_names(wide)
 
 
 @pytest.fixture(scope="module")
