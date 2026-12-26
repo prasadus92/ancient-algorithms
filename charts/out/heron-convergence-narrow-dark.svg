@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="342pt" height="388.8pt" viewBox="0 0 342 388.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 388.8 
+L 342 388.8 
+L 342 0 
+L 0 0 
+z
+" style="fill: #0c0c0c"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 51.3 308.954 
+L 246.24 308.954 
+L 246.24 88.182 
+L 51.3 88.182 
+z
+" style="fill: #0c0c0c"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #a3a3a0" x="60.160909" y="326.378" transform="rotate(-0 60.160909 326.378)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #a3a3a0" x="95.604545" y="326.378" transform="rotate(-0 95.604545 326.378)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #a3a3a0" x="131.048182" y="326.378" transform="rotate(-0 131.048182 326.378)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #a3a3a0" x="166.491818" y="326.378" transform="rotate(-0 166.491818 326.378)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #a3a3a0" x="201.935455" y="326.378" transform="rotate(-0 201.935455 326.378)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #a3a3a0" x="237.379091" y="326.378" transform="rotate(-0 237.379091 326.378)">5</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #a3a3a0" x="148.77" y="348.358" transform="rotate(-0 148.77 348.358)">Steps of the rule</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 51.3 298.918909 
+L 246.24 298.918909 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="304.630909" transform="rotate(-0 45.3 304.630909)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 51.3 273.187907 
+L 246.24 273.187907 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_9">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="278.899907" transform="rotate(-0 45.3 278.899907)">10</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 51.3 247.456904 
+L 246.24 247.456904 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="253.168904" transform="rotate(-0 45.3 253.168904)">20</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 51.3 221.725902 
+L 246.24 221.725902 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_11">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="227.437902" transform="rotate(-0 45.3 227.437902)">30</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 51.3 195.9949 
+L 246.24 195.9949 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="201.7069" transform="rotate(-0 45.3 201.7069)">40</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_17">
+      <path d="M 51.3 170.263897 
+L 246.24 170.263897 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_13">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="175.975897" transform="rotate(-0 45.3 175.975897)">50</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19">
+      <path d="M 51.3 144.532895 
+L 246.24 144.532895 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_14">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="150.244895" transform="rotate(-0 45.3 150.244895)">60</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_21">
+      <path d="M 51.3 118.801893 
+L 246.24 118.801893 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_15">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="124.513893" transform="rotate(-0 45.3 124.513893)">70</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_23">
+      <path d="M 51.3 93.07089 
+L 246.24 93.07089 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #1d1d1d; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_16">
+      <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: end; fill: #a3a3a0" x="45.3" y="98.78289" transform="rotate(-0 45.3 98.78289)">80</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; fill: #a3a3a0" x="21.4015" y="198.568" transform="rotate(-90 21.4015 198.568)">k, with the error below 10^-k</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 51.3 308.954 
+L 246.24 308.954 
+" style="fill: none; stroke: #2e2e2e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 60.160909 298.918909 
+L 95.604545 291.199608 
+L 131.048182 278.334107 
+L 166.491818 252.603105 
+L 201.935455 201.1411 
+L 237.379091 98.217091 
+" clip-path="url(#p1617a8c34f)" style="fill: none; stroke: #fc4c42; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; text-anchor: start; fill: #f2f2f0" x="245.379091" y="102.765091" transform="rotate(-0 245.379091 102.765091)">Heron's rule</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m528f59fc96" d="M 0 3.162278 
+C 0.838646 3.162278 1.643056 2.82908 2.236068 2.236068 
+C 2.82908 1.643056 3.162278 0.838646 3.162278 0 
+C 3.162278 -0.838646 2.82908 -1.643056 2.236068 -2.236068 
+C 1.643056 -2.82908 0.838646 -3.162278 0 -3.162278 
+C -0.838646 -3.162278 -1.643056 -2.82908 -2.236068 -2.236068 
+C -2.82908 -1.643056 -3.162278 -0.838646 -3.162278 0 
+C -3.162278 0.838646 -2.82908 1.643056 -2.236068 2.236068 
+C -1.643056 2.82908 -0.838646 3.162278 0 3.162278 
+z
+" style="stroke: #0c0c0c; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p1617a8c34f)">
+     <use xlink:href="#m528f59fc96" x="60.160909" y="298.918909" style="fill: #fc4c42; stroke: #0c0c0c; stroke-width: 2"/>
+     <use xlink:href="#m528f59fc96" x="95.604545" y="291.199608" style="fill: #fc4c42; stroke: #0c0c0c; stroke-width: 2"/>
+     <use xlink:href="#m528f59fc96" x="131.048182" y="278.334107" style="fill: #fc4c42; stroke: #0c0c0c; stroke-width: 2"/>
+     <use xlink:href="#m528f59fc96" x="166.491818" y="252.603105" style="fill: #fc4c42; stroke: #0c0c0c; stroke-width: 2"/>
+     <use xlink:href="#m528f59fc96" x="201.935455" y="201.1411" style="fill: #fc4c42; stroke: #0c0c0c; stroke-width: 2"/>
+     <use xlink:href="#m528f59fc96" x="237.379091" y="98.217091" style="fill: #fc4c42; stroke: #0c0c0c; stroke-width: 2"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f0" transform="translate(10.26 24.5625)">5 steps of Heron's rule bring the</text>
+   <text style="font-weight: 700; font-size: 15px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f0" transform="translate(10.26 42.8775)">error in the root of 720 below 10^-78</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #a3a3a0" transform="translate(10.26 61.446)">Largest k with the error below 10^-k after each</text>
+   <text style="font-size: 12px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #a3a3a0" transform="translate(10.26 75.762)">step, starting from 27</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 11px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #a3a3a0" transform="translate(10.26 367.348)">Source: ancient_algorithms.heron, exact fractions.</text>
+   <text style="font-size: 11px; font-family: 'General Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #a3a3a0" transform="translate(10.26 380.471)">github.com/prasadus92/ancient-algorithms</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1617a8c34f">
+   <rect x="51.3" y="88.182" width="194.94" height="220.772"/>
+  </clipPath>
+ </defs>
+</svg>

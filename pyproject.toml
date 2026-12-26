@@ -31,6 +31,7 @@ packages = ["src/ancient_algorithms"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["charts"]
 addopts = "-q"
 
 [tool.ruff]

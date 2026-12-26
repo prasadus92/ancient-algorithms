@@ -53,7 +53,7 @@ With pip: `pip install -e . pytest hypothesis`, then `pytest`.
 
 ## Charts
 
-`charts/render.py` draws the convergence and step-count charts used in the write-ups from the package's own results, as SVG and PNG in light and dark. The rendered files are in `charts/out/`. The `dev` group installs matplotlib for it.
+`charts/render.py` draws the convergence and step-count charts used in the write-ups from the package's own results, as SVG and PNG in light and dark, each in a wide layout and a narrow one for phones. The rendered files are in `charts/out/`. The `dev` group installs matplotlib for it.
 
 ```bash
 uv run python charts/render.py
